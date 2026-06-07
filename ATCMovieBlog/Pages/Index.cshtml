@@ -1,0 +1,114 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4 fw-bold">
+        ATC Movie Blog
+    </h1>
+
+    <p class="lead">
+        Movie Admin Dashboard
+    </p>
+
+    <a asp-page="/MoviePages/Index"
+       class="btn btn-dark m-2">
+        Movies
+    </a>
+
+    <a asp-page="/CastPages/Index"
+       class="btn btn-primary m-2">
+        Cast Members
+    </a>
+</div>
+
+<div class="row">
+
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg"
+                 class="card-img-top"
+                 height="400" />
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Avatar
+                </h5>
+
+                <p class="card-text">
+                    A science fiction movie about Pandora.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/2/22/Titanic_poster.jpg"
+                 class="card-img-top"
+                 height="400" />
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Titanic
+                </h5>
+
+                <p class="card-text">
+                    A romance movie on the Titanic ship.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/7f/Inception_ver3.jpg"
+                 class="card-img-top"
+                 height="400" />
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Inception
+                </h5>
+
+                <p class="card-text">
+                    A movie about dreams and mind control.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+                 class="card-img-top"
+                 height="400" />
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Interstellar
+                </h5>
+
+                <p class="card-text">
+                    A space adventure movie.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+</div>
